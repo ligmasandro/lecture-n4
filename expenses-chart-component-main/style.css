@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: DM sans;
+  background-color: hsl(26, 66%, 93%);
+}
+
+.main_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.head_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: hsl(10, 79%, 65%);
+  width: 100%;
+  padding: 20px;
+  border-radius: 10px;
+}
+.balance {
+  color: white;
+  font-weight: 300;
+  width: 100%;
+}
+.spain {
+  font-size: 24px;
+  font-weight: 500;
+}
+.info_contianer {
+  margin-top: 15px;
+  background-color: white;
+  border-radius: 5px;
+  padding: 15px;
+  width: 100%;
+}
+.spend_container {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+h1 {
+  margin-bottom: 40px;
+}
+p {
+  height: 50px;
+  width: 30px;
+
+  border-radius: 5px;
+  background-color: hsl(10, 79%, 65%);
+}
+.bar1,
+.bar2,
+.bar3,
+.bar4,
+.bar5,
+.bar6,
+.bar7 {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 5px;
+
+  cursor: pointer;
+
+  align-items: center;
+}
+.bar1:hover,
+.bar2:hover,
+.bar3:hover,
+.bar4:hover,
+.bar5:hover,
+.bar6:hover,
+.bar7:hover,
+p:hover {
+  opacity: 0.7;
+  transition: 1s;
+}
+
+.bar2 p {
+  height: 100px;
+  width: 35px;
+
+  border-radius: 5px;
+  background-color: hsl(10, 79%, 65%);
+}
+
+.bar3 p {
+  height: 150px;
+  width: 35px;
+
+  border-radius: 5px;
+  background-color: hsl(186, 34%, 65%);
+}
+.bar4 p {
+  height: 90px;
+  width: 35px;
+
+  border-radius: 5px;
+  background-color: hsl(10, 79%, 65%);
+}
+.bar5 p {
+  height: 70px;
+  width: 35px;
+
+  border-radius: 5px;
+  background-color: hsl(10, 79%, 65%);
+}
+.bar6 p {
+  height: 130px;
+  width: 35px;
+
+  border-radius: 5px;
+  background-color: hsl(10, 79%, 65%);
+}
+.bar7 p {
+  height: 80px;
+  width: 35px;
+
+  border-radius: 5px;
+  background-color: hsl(10, 79%, 65%);
+}
+.bottom_container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.line {
+  height: 1px;
+  width: 100%;
+
+  background-color: hsl(28, 10%, 53%);
+  opacity: 30%;
+  padding: 1px;
+}
+
+.total_in_month {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px;
+}
+h3 {
+  font-weight: 200;
+}
+.amount {
+  font-weight: 600;
+  font-size: 30px;
+}
+.precentige {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: end;
+  padding-top: 20px;
+}
+.gain {
+  margin-bottom: -25px;
+  font-size: 20px;
+  font-weight: 200;
+}
